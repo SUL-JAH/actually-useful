@@ -5,7 +5,7 @@
 // @description  Shop on your terms instead of Amazon's.
 // @author       Claude / Melissa (ko-fi.com/tibbalsgribbin)
 // @license      All Rights Reserved
-// @match        https://www.amazon.com/s*
+// @match        https://www.amazon.co.uk
 // @match        https://smile.amazon.com/s*
 // @grant        none
 // @run-at       document-idle
